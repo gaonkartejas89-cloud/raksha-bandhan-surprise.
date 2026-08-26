@@ -1,0 +1,2542 @@
+```css
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+html,
+body{
+
+    width:100%;
+
+    min-height:100%;
+
+}
+
+
+body{
+
+    font-family:
+    "Trebuchet MS",
+    Arial,
+    sans-serif;
+
+    background:#080012;
+
+    color:white;
+
+    overflow:hidden;
+
+}
+
+
+/* =====================================================
+   STARS
+===================================================== */
+
+.stars{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:0;
+
+}
+
+
+.star{
+
+    position:absolute;
+
+    width:3px;
+
+    height:3px;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:
+    0 0 8px white;
+
+    animation:
+    twinkle 2s infinite alternate;
+
+}
+
+
+@keyframes twinkle{
+
+    from{
+
+        opacity:.2;
+
+        transform:scale(.6);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1.5);
+
+    }
+
+}
+
+
+/* =====================================================
+   PAGES
+===================================================== */
+
+.page{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100vw;
+
+    height:100vh;
+
+    display:none;
+
+    overflow:auto;
+
+    z-index:5;
+
+}
+
+
+.page.active{
+
+    display:flex;
+
+}
+
+
+.page-number{
+
+    position:fixed;
+
+    bottom:20px;
+
+    right:25px;
+
+    padding:7px 14px;
+
+    border-radius:20px;
+
+    background:
+    rgba(0,0,0,.45);
+
+    color:#cbb5d5;
+
+    font-size:12px;
+
+    letter-spacing:2px;
+
+    z-index:100;
+
+}
+
+
+/* =====================================================
+   TOAST
+===================================================== */
+
+.toast{
+
+    position:fixed;
+
+    top:25px;
+
+    left:50%;
+
+    transform:
+    translate(-50%,-100px);
+
+    background:#190024;
+
+    border:
+    2px solid #ff49ba;
+
+    padding:14px 25px;
+
+    border-radius:30px;
+
+    z-index:999;
+
+    box-shadow:
+    0 0 30px
+    rgba(255,50,180,.4);
+
+    transition:.4s;
+
+}
+
+
+.toast.show{
+
+    transform:
+    translate(-50%,0);
+
+}
+
+
+/* =====================================================
+   PAGE 1
+===================================================== */
+
+#page1{
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+
+    radial-gradient(
+        circle at 20% 50%,
+        #46125c,
+        transparent 35%
+    ),
+
+    radial-gradient(
+        circle at 80% 50%,
+        #25104d,
+        transparent 35%
+    ),
+
+    #090011;
+
+}
+
+
+.login-wrapper{
+
+    width:95%;
+
+    max-width:1100px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:45px;
+
+}
+
+
+/* =====================================================
+   SHINCHAN LOGIN IMAGE
+===================================================== */
+
+.login-character{
+
+    width:390px;
+
+    height:520px;
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+
+.shinchan-login{
+
+    width:360px;
+
+    max-height:490px;
+
+    object-fit:contain;
+
+    border-radius:25px;
+
+    filter:
+    drop-shadow(
+        0 25px 30px
+        rgba(0,0,0,.5)
+    );
+
+    animation:
+
+    floating 3s ease-in-out infinite;
+
+}
+
+
+@keyframes floating{
+
+    0%,
+    100%{
+
+        transform:
+        translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+        translateY(-12px);
+
+    }
+
+}
+
+
+.speech{
+
+    position:absolute;
+
+    top:15px;
+
+    left:0;
+
+    padding:15px 20px;
+
+    background:white;
+
+    color:#171017;
+
+    border-radius:25px;
+
+    font-weight:bold;
+
+    transform:rotate(-3deg);
+
+    box-shadow:
+    5px 6px 0 #ff3ba9;
+
+    z-index:20;
+
+}
+
+
+/* =====================================================
+   LOGIN CARD
+===================================================== */
+
+.login-card{
+
+    width:440px;
+
+    background:#100b17;
+
+    border:
+    2px solid #4c3355;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 30px 80px
+    rgba(0,0,0,.5),
+
+    0 0 50px
+    rgba(255,40,170,.08);
+
+}
+
+
+.terminal-top{
+
+    height:45px;
+
+    background:#19121f;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 15px;
+
+    gap:8px;
+
+    border-bottom:
+    1px solid #34253a;
+
+}
+
+
+.dot{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+}
+
+
+.red{
+    background:#ff5b63;
+}
+
+
+.yellow{
+    background:#ffc94d;
+}
+
+
+.green{
+    background:#46d369;
+}
+
+
+.terminal-title{
+
+    margin-left:10px;
+
+    color:#806d87;
+
+    font-family:monospace;
+
+    font-size:12px;
+
+}
+
+
+.login-content{
+
+    padding:35px;
+
+}
+
+
+.lock-icon{
+
+    font-size:50px;
+
+}
+
+
+.mini-label{
+
+    margin-top:10px;
+
+    color:#a894ae;
+
+    font-size:11px;
+
+    letter-spacing:3px;
+
+}
+
+
+.login-content h1{
+
+    margin-top:10px;
+
+    font-size:45px;
+
+}
+
+
+.login-content h1 span{
+
+    color:#ff42b5;
+
+}
+
+
+.login-subtitle{
+
+    color:#86768d;
+
+    font-size:13px;
+
+    margin:8px 0 25px;
+
+}
+
+
+.login-content label{
+
+    display:block;
+
+    text-align:left;
+
+    color:#b9a8be;
+
+    font-size:11px;
+
+    font-weight:bold;
+
+    letter-spacing:1px;
+
+    margin:15px 0 7px;
+
+}
+
+
+.login-content input[type="text"],
+.login-content input[type="password"]{
+
+    width:100%;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    border:
+    1px solid #44334a;
+
+    background:#09060c;
+
+    color:white;
+
+    outline:none;
+
+    font-size:14px;
+
+}
+
+
+.login-content input:focus{
+
+    border-color:#ff42b5;
+
+    box-shadow:
+    0 0 15px
+    rgba(255,66,181,.15);
+
+}
+
+
+.remember-row{
+
+    margin-top:15px;
+
+}
+
+
+.check{
+
+    display:flex !important;
+
+    align-items:center;
+
+    gap:8px;
+
+    margin:0 !important;
+
+    text-transform:none;
+
+    letter-spacing:0 !important;
+
+}
+
+
+.check input{
+
+    accent-color:#ff42b5;
+
+}
+
+
+.check span{
+
+    color:#75677b;
+
+    font-size:11px;
+
+}
+
+
+.primary-btn,
+.guest-btn,
+.comic-btn{
+
+    border:none;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-weight:bold;
+
+}
+
+
+.primary-btn{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #ff299d,
+        #8238c5
+    );
+
+    color:white;
+
+    font-size:14px;
+
+}
+
+
+.primary-btn:hover{
+
+    transform:
+    translateY(-3px);
+
+    box-shadow:
+    0 15px 35px
+    rgba(255,41,157,.35);
+
+}
+
+
+.guest-btn{
+
+    background:transparent;
+
+    color:#8c7b92;
+
+    margin-top:15px;
+
+    font-size:12px;
+
+}
+
+
+.login-message{
+
+    min-height:25px;
+
+    margin-top:15px;
+
+    color:#ff6dc7;
+
+    font-size:12px;
+
+}
+
+
+.security{
+
+    margin-top:15px;
+
+    padding-top:15px;
+
+    border-top:
+    1px solid #2c212f;
+
+    color:#6f6175;
+
+    font-family:monospace;
+
+    font-size:10px;
+
+}
+
+
+.green-dot{
+
+    display:inline-block;
+
+    width:7px;
+
+    height:7px;
+
+    background:#42d36c;
+
+    border-radius:50%;
+
+    box-shadow:
+    0 0 8px #42d36c;
+
+}
+
+
+.security strong{
+
+    color:#4fd678;
+
+}
+
+
+/* =====================================================
+   PAGE 2
+===================================================== */
+
+#page2{
+
+    background:
+
+    linear-gradient(
+        180deg,
+        #0e0420,
+        #1b0730
+    );
+
+    padding:30px;
+
+}
+
+
+.dashboard{
+
+    width:100%;
+
+    max-width:1100px;
+
+    margin:auto;
+
+}
+
+
+.top-nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:10px 0 30px;
+
+    border-bottom:
+    1px solid #362242;
+
+}
+
+
+.logo{
+
+    font-weight:bold;
+
+    color:#ff61c6;
+
+    letter-spacing:2px;
+
+}
+
+
+.status{
+
+    color:#55dc82;
+
+    font-family:monospace;
+
+    font-size:11px;
+
+}
+
+
+.dashboard-header{
+
+    margin-top:35px;
+
+}
+
+
+.dashboard-header p{
+
+    color:#8c7199;
+
+    font-size:11px;
+
+    letter-spacing:3px;
+
+}
+
+
+.dashboard-header h1{
+
+    margin-top:10px;
+
+    font-size:
+    clamp(35px,6vw,60px);
+
+}
+
+
+.dashboard-header h1 span{
+
+    color:#ff57c3;
+
+}
+
+
+.mission-badge{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:8px 15px;
+
+    background:#321049;
+
+    border:
+    1px solid #6b3180;
+
+    border-radius:20px;
+
+    color:#f2a6df;
+
+    font-size:11px;
+
+}
+
+
+/* =====================================================
+   MAIN SHINCHAN + HIMAWARI IMAGE
+===================================================== */
+
+.main-duo-image{
+
+    width:100%;
+
+    max-width:700px;
+
+    height:270px;
+
+    margin:25px auto 35px;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    border:
+    2px solid #5a376b;
+
+    background:#160a20;
+
+    box-shadow:
+    0 20px 60px
+    rgba(0,0,0,.4);
+
+}
+
+
+.main-duo-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.5s;
+
+}
+
+
+.main-duo-image:hover img{
+
+    transform:scale(1.04);
+
+}
+
+
+/* =====================================================
+   STATS
+===================================================== */
+
+.section-title{
+
+    font-size:18px;
+
+    color:#bfa6c8;
+
+    margin:20px 0;
+
+}
+
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:15px;
+
+}
+
+
+.stat-card{
+
+    padding:20px;
+
+    border-radius:16px;
+
+    background:
+    rgba(255,255,255,.035);
+
+    border:
+    1px solid #3b2744;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.stat-card:hover{
+
+    transform:
+    translateY(-6px);
+
+    border-color:#ff42b5;
+
+}
+
+
+.stat-icon{
+
+    font-size:35px;
+
+}
+
+
+.stat-card h3{
+
+    margin:10px 0;
+
+    font-size:13px;
+
+}
+
+
+.stat-card strong{
+
+    display:block;
+
+    margin-top:7px;
+
+    color:#ff7bd2;
+
+}
+
+
+.bar{
+
+    width:100%;
+
+    height:7px;
+
+    background:#251b2a;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+
+.fill{
+
+    height:100%;
+
+    border-radius:20px;
+
+}
+
+
+.fill.pink{
+    background:#ff42b5;
+}
+
+
+.fill.yellow{
+    background:#ffd84c;
+}
+
+
+.fill.red{
+    background:#ff5269;
+}
+
+
+.fill.blue{
+    background:#478cff;
+}
+
+
+.mission-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:30px;
+
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.comic-btn{
+
+    padding:13px 20px;
+
+    border-radius:10px;
+
+    background:#ff299d;
+
+    color:white;
+
+    font-size:12px;
+
+}
+
+
+.comic-btn:hover{
+
+    transform:
+    translateY(-3px)
+    scale(1.03);
+
+    box-shadow:
+    0 10px 30px
+    rgba(255,40,160,.25);
+
+}
+
+
+.comic-btn.purple{
+
+    background:#7337c7;
+
+}
+
+
+/* =====================================================
+   PAGE 3 STORY
+===================================================== */
+
+#page3{
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#f7d84b;
+
+    color:#151018;
+
+    padding:30px;
+
+}
+
+
+.comic-page{
+
+    width:100%;
+
+    max-width:1050px;
+
+    text-align:center;
+
+}
+
+
+.comic-header{
+
+    margin-bottom:25px;
+
+}
+
+
+.comic-header div{
+
+    font-family:monospace;
+
+    font-size:12px;
+
+    letter-spacing:3px;
+
+}
+
+
+.comic-header h1{
+
+    font-size:
+    clamp(35px,6vw,60px);
+
+    text-shadow:
+    4px 4px 0 white;
+
+}
+
+
+.comic-header h1 span{
+
+    color:#ff3c9f;
+
+}
+
+
+.comic-header p{
+
+    margin-top:8px;
+
+    font-size:14px;
+
+}
+
+
+/* =====================================================
+   STORY GRID
+===================================================== */
+
+.story-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(2,1fr);
+
+    gap:18px;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+
+.story-card{
+
+    position:relative;
+
+    background:white;
+
+    border:
+    5px solid #151018;
+
+    box-shadow:
+    7px 7px 0 #151018;
+
+    cursor:pointer;
+
+    overflow:hidden;
+
+    transition:.3s;
+
+}
+
+
+.story-card:hover{
+
+    transform:
+    translate(-4px,-4px);
+
+    box-shadow:
+    11px 11px 0 #151018;
+
+}
+
+
+.story-card img{
+
+    width:100%;
+
+    height:240px;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+
+.story-number{
+
+    position:absolute;
+
+    top:8px;
+
+    left:8px;
+
+    width:35px;
+
+    height:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#ff3c9f;
+
+    color:white;
+
+    border:
+    3px solid #151018;
+
+    border-radius:50%;
+
+    font-weight:bold;
+
+    z-index:5;
+
+}
+
+
+.story-caption{
+
+    padding:15px;
+
+    background:white;
+
+    text-align:left;
+
+}
+
+
+.story-caption h3{
+
+    font-size:15px;
+
+    margin-bottom:5px;
+
+}
+
+
+.story-caption p{
+
+    font-size:11px;
+
+    color:#65566b;
+
+}
+
+
+.comic-popup{
+
+    min-height:30px;
+
+    margin:20px auto;
+
+    font-weight:bold;
+
+    font-size:14px;
+
+}
+
+
+/* =====================================================
+   PAGE 4
+   SECRET LETTER
+===================================================== */
+
+#page4{
+
+    background:
+
+    radial-gradient(
+        circle,
+        #3b1250,
+        #110018
+    );
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+    overflow-y:auto;
+
+    overflow-x:hidden;
+
+}
+
+
+/* =====================================================
+   LETTER PAGE
+===================================================== */
+
+.letter-page{
+
+    width:100%;
+
+    max-width:850px;
+
+    text-align:center;
+
+    margin:auto;
+
+    padding-bottom:40px;
+
+}
+
+
+/* =====================================================
+   LETTER HEADING
+===================================================== */
+
+.letter-heading span{
+
+    color:#ff55c3;
+
+    font-family:monospace;
+
+    font-size:11px;
+
+    letter-spacing:3px;
+
+}
+
+
+.letter-heading h1{
+
+    margin-top:10px;
+
+    font-size:
+    clamp(35px,6vw,60px);
+
+}
+
+
+.letter-heading h1 span{
+
+    color:#ff59c6;
+
+}
+
+
+/* =====================================================
+   ENVELOPE
+===================================================== */
+
+.envelope-container{
+
+    margin:35px auto 20px;
+
+    cursor:pointer;
+
+    width:280px;
+
+}
+
+
+.envelope{
+
+    width:280px;
+
+    height:190px;
+
+    position:relative;
+
+    margin:auto;
+
+}
+
+
+.envelope-back{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #ff3eaa,
+        #8128ae
+    );
+
+    border-radius:10px;
+
+    box-shadow:
+    0 20px 50px
+    rgba(0,0,0,.4);
+
+}
+
+
+.letter-paper{
+
+    position:absolute;
+
+    width:235px;
+
+    height:170px;
+
+    background:#fff4d8;
+
+    left:22px;
+
+    top:10px;
+
+    border-radius:5px;
+
+    transition:.8s;
+
+    z-index:2;
+
+}
+
+
+.paper-content{
+
+    color:#e63e9e;
+
+    font-size:50px;
+
+    margin-top:50px;
+
+}
+
+
+.envelope-flap{
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:0;
+
+    height:0;
+
+    border-left:
+    140px solid transparent;
+
+    border-right:
+    140px solid transparent;
+
+    border-top:
+    100px solid #ff67bd;
+
+    z-index:4;
+
+    transform-origin:top;
+
+    transition:.8s;
+
+}
+
+
+.envelope-container:hover
+.letter-paper{
+
+    transform:
+    translateY(-80px);
+
+}
+
+
+.envelope-container:hover
+.envelope-flap{
+
+    transform:
+    rotateX(180deg);
+
+}
+
+
+.envelope-container > p{
+
+    margin-top:20px;
+
+    color:#a991ad;
+
+    font-size:11px;
+
+    letter-spacing:2px;
+
+}
+
+
+/* =====================================================
+   REAL LETTER
+===================================================== */
+
+.real-letter{
+
+    display:none;
+
+    width:min(90%, 800px);
+
+    max-height:65vh;
+
+    margin:30px auto;
+
+    animation:
+    letterAppear .8s ease;
+
+    overflow:hidden;
+
+    position:relative;
+
+    box-sizing:border-box;
+
+}
+
+
+/* =====================================================
+   SCROLLABLE LETTER AREA
+===================================================== */
+
+.letter-scroll-area{
+
+    width:100%;
+
+    height:100%;
+
+    max-height:65vh;
+
+    overflow-y:auto;
+
+    overflow-x:hidden;
+
+    scroll-behavior:smooth;
+
+    box-sizing:border-box;
+
+    padding-right:8px;
+
+}
+
+
+/* =====================================================
+   LETTER PAPER INSIDE
+===================================================== */
+
+.letter-paper-inside{
+
+    position:relative;
+
+    width:100%;
+
+    min-height:100%;
+
+    height:auto;
+
+    padding:40px;
+
+    background:#fff4d8;
+
+    color:#39263d;
+
+    border-radius:5px;
+
+    text-align:left;
+
+    box-shadow:
+    0 20px 70px
+    rgba(0,0,0,.4);
+
+    box-sizing:border-box;
+
+    overflow:visible;
+
+}
+
+
+/* =====================================================
+   LETTER HEADING
+===================================================== */
+
+.letter-paper-inside h2{
+
+    color:#b62c72;
+
+    margin-bottom:20px;
+
+}
+
+
+/* =====================================================
+   LETTER TEXT
+===================================================== */
+
+.letter-paper-inside p{
+
+    font-family:Georgia,serif;
+
+    line-height:1.7;
+
+    font-size:16px;
+
+    margin-bottom:25px;
+
+}
+
+
+/* =====================================================
+   LETTER STAMP
+===================================================== */
+
+.stamp{
+
+    position:absolute;
+
+    right:25px;
+
+    top:20px;
+
+    width:60px;
+
+    height:60px;
+
+    border:
+    3px dashed #d04b86;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transform:rotate(15deg);
+
+}
+
+
+/* =====================================================
+   LETTER BUTTON
+===================================================== */
+
+.letter-paper-inside .comic-btn{
+
+    display:block;
+
+    margin:25px auto 20px auto;
+
+}
+
+
+/* =====================================================
+   LETTER SCROLLBAR
+===================================================== */
+
+.letter-scroll-area::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+
+.letter-scroll-area::-webkit-scrollbar-track{
+
+    background:
+    rgba(0,0,0,.08);
+
+    border-radius:10px;
+
+}
+
+
+.letter-scroll-area::-webkit-scrollbar-thumb{
+
+    background:
+    rgba(0,0,0,.35);
+
+    border-radius:10px;
+
+}
+
+
+.letter-scroll-area::-webkit-scrollbar-thumb:hover{
+
+    background:
+    rgba(0,0,0,.55);
+
+}
+
+
+/* Firefox */
+
+.letter-scroll-area{
+
+    scrollbar-width:thin;
+
+    scrollbar-color:
+    rgba(0,0,0,.35)
+    rgba(0,0,0,.08);
+
+}
+
+
+/* =====================================================
+   LETTER ANIMATION
+===================================================== */
+
+@keyframes letterAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+
+    }
+
+}
+
+
+/* =====================================================
+   PAGE 5 CERTIFICATE
+===================================================== */
+
+#page5{
+
+    background:
+
+    radial-gradient(
+        circle at center,
+        #40200b,
+        #110a05
+    );
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+
+.certificate-page{
+
+    width:100%;
+
+    max-width:950px;
+
+    text-align:center;
+
+}
+
+
+.certificate{
+
+    position:relative;
+
+    padding:45px;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #fff9df,
+        #f5e7ad
+    );
+
+    color:#3d2410;
+
+    border:
+    10px double #b78a22;
+
+    box-shadow:
+    0 0 0 4px #4e3512,
+    0 20px 80px
+    rgba(0,0,0,.6);
+
+    overflow:hidden;
+
+}
+
+
+.certificate:before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:10px;
+
+    border:
+    2px solid #b78a22;
+
+    pointer-events:none;
+
+}
+
+
+.corner{
+
+    position:absolute;
+
+    font-size:35px;
+
+    color:#bd8a1c;
+
+}
+
+
+.top-left{
+    top:15px;
+    left:20px;
+}
+
+
+.top-right{
+    top:15px;
+    right:20px;
+}
+
+
+.bottom-left{
+    bottom:15px;
+    left:20px;
+}
+
+
+.bottom-right{
+    bottom:15px;
+    right:20px;
+}
+
+
+.certificate-header{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+.mini-crown{
+
+    font-size:40px;
+
+}
+
+
+.certificate-header p{
+
+    font-size:11px;
+
+    letter-spacing:5px;
+
+    color:#87651b;
+
+}
+
+
+.certificate-header h1{
+
+    font-family:Georgia,serif;
+
+    font-size:
+    clamp(40px,7vw,65px);
+
+    letter-spacing:4px;
+
+    color:#815b0f;
+
+}
+
+
+.certificate-header h2{
+
+    font-size:15px;
+
+    letter-spacing:4px;
+
+    color:#a2761c;
+
+}
+
+
+.certificate-line{
+
+    width:70%;
+
+    height:2px;
+
+    background:#bd8b26;
+
+    margin:25px auto;
+
+}
+
+
+.certify{
+
+    font-family:Georgia,serif;
+
+    font-style:italic;
+
+    font-size:16px;
+
+}
+
+
+.certificate-name{
+
+    font-family:
+    "Brush Script MT",
+    cursive;
+
+    font-size:
+    clamp(45px,8vw,75px);
+
+    color:#9b1d43;
+
+    margin:10px 0;
+
+    border-bottom:
+    2px solid #b78a22;
+
+    display:inline-block;
+
+    padding:0 40px 5px;
+
+}
+
+
+.reason{
+
+    font-family:Georgia,serif;
+
+    margin-top:15px;
+
+}
+
+
+.achievement-list{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:8px;
+
+    margin:20px auto;
+
+    max-width:650px;
+
+}
+
+
+.achievement-list span{
+
+    padding:8px 12px;
+
+    border:
+    1px solid #c39a43;
+
+    border-radius:20px;
+
+    background:#f8edc4;
+
+    font-size:11px;
+
+}
+
+
+.award-text{
+
+    margin:25px 0;
+
+    font-family:Georgia,serif;
+
+}
+
+
+.award-text strong{
+
+    color:#8e1e42;
+
+    letter-spacing:3px;
+
+}
+
+
+.award-text span{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    color:#74510f;
+
+}
+
+
+.certificate-bottom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:30px;
+
+}
+
+
+.signature{
+
+    width:180px;
+
+    text-align:center;
+
+}
+
+
+.signature-line{
+
+    height:1px;
+
+    background:#6f5017;
+
+    margin-bottom:8px;
+
+}
+
+
+.signature strong{
+
+    display:block;
+
+    font-family:Georgia,serif;
+
+}
+
+
+.signature small{
+
+    font-size:9px;
+
+    color:#92762f;
+
+}
+
+
+/* =====================================================
+   STAMP
+===================================================== */
+
+.official-stamp{
+
+    width:110px;
+
+    height:110px;
+
+    border:
+    5px double #a52743;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transform:rotate(-12deg);
+
+    color:#a52743;
+
+    opacity:.9;
+
+    position:relative;
+
+}
+
+
+.official-stamp:before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:8px;
+
+    border:
+    2px dashed #a52743;
+
+    border-radius:50%;
+
+}
+
+
+.stamp-inner{
+
+    font-family:Georgia,serif;
+
+    font-size:11px;
+
+    font-weight:bold;
+
+    line-height:1.5;
+
+    text-align:center;
+
+}
+
+
+.certificate-number{
+
+    margin-top:25px;
+
+    font-family:monospace;
+
+    font-size:9px;
+
+    color:#91712d;
+
+}
+
+
+.certificate-actions{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:25px;
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:800px){
+
+    .login-wrapper{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+
+    .login-character{
+
+        width:280px;
+
+        height:220px;
+
+    }
+
+
+    .shinchan-login{
+
+        width:220px;
+
+        max-height:210px;
+
+    }
+
+
+    .speech{
+
+        top:0;
+
+        left:0;
+
+    }
+
+
+    .login-card{
+
+        width:95%;
+
+        max-width:440px;
+
+    }
+
+
+    .main-duo-image{
+
+        height:220px;
+
+    }
+
+
+    .stats-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+
+    .story-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .story-card img{
+
+        height:230px;
+
+    }
+
+
+    .certificate{
+
+        padding:30px 15px;
+
+    }
+
+
+    .certificate-bottom{
+
+        gap:10px;
+
+    }
+
+
+    .signature{
+
+        width:100px;
+
+    }
+
+
+    .official-stamp{
+
+        width:80px;
+
+        height:80px;
+
+    }
+
+
+    .stamp-inner{
+
+        font-size:8px;
+
+    }
+
+
+    /* =============================================
+       PAGE 4 MOBILE
+    ============================================== */
+
+    #page4{
+
+        align-items:flex-start;
+
+        padding:20px 15px 50px;
+
+    }
+
+
+    .letter-page{
+
+        padding-bottom:50px;
+
+    }
+
+
+    .letter-heading h1{
+
+        font-size:
+        clamp(30px,9vw,50px);
+
+    }
+
+
+    .envelope-container{
+
+        margin:25px auto 15px;
+
+    }
+
+
+    .real-letter{
+
+        width:92%;
+
+        max-height:68vh;
+
+        margin:15px auto;
+
+    }
+
+
+    .letter-scroll-area{
+
+        max-height:68vh;
+
+        padding-right:6px;
+
+    }
+
+
+    .letter-paper-inside{
+
+        padding:25px 20px;
+
+    }
+
+
+    .letter-paper-inside h2{
+
+        font-size:1.5rem;
+
+    }
+
+
+    .letter-paper-inside p{
+
+        font-size:.95rem;
+
+        line-height:1.7;
+
+    }
+
+
+    .letter-scroll-area::-webkit-scrollbar{
+
+        width:6px;
+
+    }
+
+}
+
+
+@media(max-width:500px){
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    .mission-buttons{
+
+        flex-direction:column;
+
+    }
+
+
+    .certificate-bottom{
+
+        flex-direction:column;
+
+    }
+
+
+    .certificate-name{
+
+        padding:0 15px;
+
+    }
+
+
+    /* =============================================
+       PAGE 4 SMALL MOBILE
+    ============================================== */
+
+    #page4{
+
+        padding:
+        15px 10px 50px;
+
+    }
+
+
+    .real-letter{
+
+        width:94%;
+
+        max-height:65vh;
+
+    }
+
+
+    .letter-scroll-area{
+
+        max-height:65vh;
+
+    }
+
+
+    .letter-paper-inside{
+
+        padding:20px 15px;
+
+    }
+
+
+    .letter-paper-inside p{
+
+        font-size:.9rem;
+
+        line-height:1.65;
+
+    }
+
+}
+
+
+@media(max-width:400px){
+
+    .real-letter{
+
+        width:94%;
+
+        max-height:65vh;
+
+    }
+
+
+    .letter-scroll-area{
+
+        max-height:65vh;
+
+    }
+
+
+    .letter-paper-inside{
+
+        padding:20px 15px;
+
+    }
+
+
+    .letter-paper-inside p{
+
+        font-size:.9rem;
+
+        line-height:1.65;
+
+    }
+
+}
+
+
+/* =====================================================
+   PRINT CERTIFICATE
+===================================================== */
+
+@media print{
+
+    body{
+
+        background:white;
+
+        overflow:visible;
+
+    }
+
+
+    .stars,
+    .page-number,
+    .certificate-actions,
+    .toast{
+
+        display:none !important;
+
+    }
+
+
+    #page1,
+    #page2,
+    #page3,
+    #page4{
+
+        display:none !important;
+
+    }
+
+
+    #page5{
+
+        display:flex !important;
+
+        position:static;
+
+        width:100%;
+
+        height:auto;
+
+        background:white;
+
+        padding:0;
+
+    }
+
+
+    .certificate-page{
+
+        max-width:none;
+
+        width:100%;
+
+    }
+
+
+    .certificate{
+
+        box-shadow:none;
+
+        width:100%;
+
+    }
+
+}
+```

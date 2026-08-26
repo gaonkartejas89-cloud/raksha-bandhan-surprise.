@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Raksha Bandhan | Sister.exe</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     BACKGROUND
+===================================================== -->
+
+<div class="stars" id="stars"></div>
+
+
+<!-- =====================================================
+     TOAST
+===================================================== -->
+
+<div class="toast" id="toast">
+
+    <span id="toastText"></span>
+
+</div>
+
+
+
+<!-- =====================================================
+     PAGE 1
+     LOGIN
+===================================================== -->
+
+<section class="page active" id="page1">
+
+
+    <div class="login-wrapper">
+
+
+        <!-- =============================================
+             SHINCHAN IMAGE
+        ============================================== -->
+
+        <div class="login-character">
+
+            <img
+                src="https://i.pinimg.com/736x/6c/ee/f1/6ceef15197d6537bcb37c45c616ee4a6.jpg"
+                alt="Shinchan"
+                class="shinchan-login"
+            >
+
+            <div class="speech">
+
+                ARE!! AAO AAO KAZAMA 
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =============================================
+             LOGIN CARD
+        ============================================== -->
+
+        <div class="login-card">
+
+
+            <div class="terminal-top">
+
+                <span class="dot red"></span>
+
+                <span class="dot yellow"></span>
+
+                <span class="dot green"></span>
+
+                <span class="terminal-title">
+                    RAKHI-SECURITY.exe
+                </span>
+
+            </div>
+
+
+
+            <div class="login-content">
+
+
+                <div class="lock-icon">
+
+                    🔐
+
+                </div>
+
+
+                <p class="mini-label">
+
+                    CLASSIFIED BROTHER SYSTEM
+
+                </p>
+
+
+                <h1>
+
+                    SISTER<span>.exe</span>
+
+                </h1>
+
+
+                <p class="login-subtitle">
+
+                    Unauthorized people are NOT
+                    allowed here.
+
+                </p>
+
+
+
+                <label>
+
+                    SISTER NAME
+
+                </label>
+
+
+                <input
+                    id="username"
+                    type="text"
+                    placeholder="Enter your name..."
+                >
+
+
+
+                <label>
+
+                    SECRET PASSWORD
+
+                </label>
+
+
+                <input
+                    id="password"
+                    type="password"
+                    placeholder="Enter secret password..."
+                >
+
+
+
+                <div class="remember-row">
+
+                    <label class="check">
+
+                        <input
+                            type="checkbox"
+                            id="remember"
+                        >
+
+                        <span>
+
+                            I promise not to tell Mom 🤫
+
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+
+                <button
+                    class="primary-btn"
+                    onclick="login()">
+
+                    ENTER SISTER HQ 🚀
+
+                </button>
+
+
+
+                <button
+                    class="guest-btn"
+                    onclick="guestLogin()">
+
+                    I forgot the password 😭
+
+                </button>
+
+
+
+                <div
+                    class="login-message"
+                    id="loginMessage">
+
+                </div>
+
+
+
+                <div class="security">
+
+                    <span class="green-dot"></span>
+
+                    BROTHER SECURITY:
+
+                    <strong>
+                        ONLINE
+                    </strong>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="page-number">
+
+        01 / 05
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     PAGE 2
+     SISTER HQ
+===================================================== -->
+
+<section class="page" id="page2">
+
+
+    <div class="dashboard">
+
+
+        <div class="top-nav">
+
+
+            <div class="logo">
+
+                🪢 RAKHI QUEST
+
+            </div>
+
+
+            <div class="status">
+
+                ● SISTER VERIFIED
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="dashboard-header">
+
+
+            <p>
+
+                CLASSIFIED MISSION #001
+
+            </p>
+
+
+            <h1>
+
+                Welcome,
+
+                <span id="sisterName">
+
+                    Sister
+
+                </span>!
+
+            </h1>
+
+
+            <div class="mission-badge">
+
+                ⭐ LEVEL 100 SISTER
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =============================================
+             SHINCHAN + HIMAWARI IMAGE
+        ============================================== -->
+
+        <div class="main-duo-image">
+
+            <img
+                src="https://i.pinimg.com/736x/5a/93/37/5a9337c7177c9662ba59fb94210ea746.jpg"
+                alt="Shinchan and Himawari"
+            >
+
+        </div>
+
+
+
+        <!-- =============================================
+             PERFORMANCE
+        ============================================== -->
+
+        <h2 class="section-title">
+
+            SISTER PERFORMANCE REPORT 📊
+
+        </h2>
+
+
+
+        <div class="stats-grid">
+
+
+            <div
+                class="stat-card"
+                onclick="showToast('Annoying level: LEGENDARY 😂')">
+
+
+                <div class="stat-icon">
+
+                    😈
+
+                </div>
+
+
+                <h3>
+
+                    Annoying Level
+
+                </h3>
+
+
+                <div class="bar">
+
+                    <div
+                        class="fill pink"
+                        style="width:97%">
+
+                    </div>
+
+                </div>
+
+
+                <strong>
+
+                    97%
+
+                </strong>
+
+
+            </div>
+
+
+
+            <!-- CRAVINGS THEFT -->
+
+            <div
+                class="stat-card"
+                onclick="showToast('Cravings Theft level: MAXIMUM 🍩😂')">
+
+
+                <div class="stat-icon">
+
+                    🍩
+
+                </div>
+
+
+                <h3>
+
+                    Cravings Theft
+
+                </h3>
+
+
+                <div class="bar">
+
+                    <div
+                        class="fill yellow"
+                        style="width:100%">
+
+                    </div>
+
+                </div>
+
+
+                <strong>
+
+                    100%
+
+                </strong>
+
+
+            </div>
+
+
+
+            <div
+                class="stat-card"
+                onclick="showToast('Emotional support: UNMATCHED ❤️')">
+
+
+                <div class="stat-icon">
+
+                    ❤️
+
+                </div>
+
+
+                <h3>
+
+                    Caring Level
+
+                </h3>
+
+
+                <div class="bar">
+
+                    <div
+                        class="fill red"
+                        style="width:100%">
+
+                    </div>
+
+                </div>
+
+
+                <strong>
+
+                    100%
+
+                </strong>
+
+
+            </div>
+
+
+
+            <div
+                class="stat-card"
+                onclick="showToast('Fighting with brother: PROFESSIONAL 😂')">
+
+
+                <div class="stat-icon">
+
+                    🥊
+
+                </div>
+
+
+                <h3>
+
+                    Fight Power
+
+                </h3>
+
+
+                <div class="bar">
+
+                    <div
+                        class="fill blue"
+                        style="width:94%">
+
+                    </div>
+
+                </div>
+
+
+                <strong>
+
+                    94%
+
+                </strong>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="mission-buttons">
+
+
+            <button
+                class="comic-btn"
+                onclick="goTo(3)">
+
+                🎬 VIEW OUR STORY
+
+            </button>
+
+
+
+            <button
+                class="comic-btn purple"
+                onclick="goTo(4)">
+
+                💌 SECRET MESSAGE
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="page-number">
+
+        02 / 05
+
+    </div>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     PAGE 3
+     STORY
+===================================================== -->
+
+<section class="page" id="page3">
+
+
+    <div class="comic-page">
+
+
+        <div class="comic-header">
+
+
+            <div>
+
+                 CHAOTIC DUO 
+                STORY UNIVERSE
+
+            </div>
+
+
+            <h1>
+
+                THE STORY OF
+
+                <span>BHONDUS</span> 📖
+
+            </h1>
+
+
+            <p>
+
+                Every brother-sister duo
+                has their own crazzzy siblings GOALS. Here's ours!
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- =============================================
+             IMAGE STORY
+        ============================================== -->
+
+        <div class="story-grid">
+
+
+
+            <!-- IMAGE 1 -->
+
+            <div
+                class="story-card"
+                onclick="panelMessage(1)">
+
+
+                <div class="story-number">
+
+                    01
+
+                </div>
+
+
+                <img
+                    src="https://i.pinimg.com/736x/1a/6a/5c/1a6a5c8f301260d0fec4095b18afbfa1.jpg"
+                    alt="Shinchan story"
+                >
+
+
+                <div class="story-caption">
+
+                    <h3>
+
+                        CARING SIBLINGS
+
+                    </h3>
+
+
+                    <p>
+
+                       Even though we're Annoying,Naughty and chaotic, but we genuinely still care for each other ❤️
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- IMAGE 2 -->
+
+            <div
+                class="story-card"
+                onclick="panelMessage(2)">
+
+
+                <div class="story-number">
+
+                    02
+
+                </div>
+
+
+                <img
+                    src="https://i.pinimg.com/1200x/8e/07/47/8e07478f14f3500f73a9c65f03fd63ec.jpg"
+                    alt="Shinchan story"
+                >
+
+
+                <div class="story-caption">
+
+                    <h3>
+
+                        FOODIE SIBLINGS 
+
+                    </h3>
+
+
+                    <p>
+
+                        We both share same levels of cravings and love for food 🍩
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- IMAGE 3 -->
+
+            <div
+                class="story-card"
+                onclick="panelMessage(3)">
+
+
+                <div class="story-number">
+
+                    03
+
+                </div>
+
+
+                <img
+                    src="https://i.pinimg.com/1200x/07/e0/6c/07e06cc880fe8d3451ac79290ae36a7a.jpg"
+                    alt="Shinchan story"
+                >
+
+
+                <div class="story-caption">
+
+                    <h3>
+
+                        THE FIGHTING DUO
+
+                    </h3>
+
+
+                    <p>
+
+                      No matter how much we fight or decided not to talk to eachtoher but we always end up talking and laughing together again 😎
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- IMAGE 4 -->
+
+            <div
+                class="story-card"
+                onclick="panelMessage(4)">
+
+
+                <div class="story-number">
+
+                    04
+
+                </div>
+
+
+                <img
+                    src="https://i.pinimg.com/1200x/ef/bc/d6/efbcd63d49d524e97c673cba79bc7f8f.jpg"
+                    alt="Shinchan and Himawari story"
+                >
+
+
+                <div class="story-caption">
+
+                    <h3>
+
+                       CHAOTIC SIBLINGS FOREVER
+
+                    </h3>
+
+
+                    <p>
+
+                      We Enjoy and Love eachother's company and love to annoy each other in our own chaotic ways 😎 
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+        <div
+            class="comic-popup"
+            id="comicPopup">
+
+
+            <span id="comicText">
+
+            </span>
+
+
+        </div>
+
+
+
+        <button
+            class="comic-btn"
+            onclick="goTo(4)">
+
+            CONTINUE THE STORY ➜
+
+        </button>
+
+
+    </div>
+
+
+
+    <div class="page-number">
+
+        03 / 05
+
+    </div>
+
+
+</section>
+
+
+```html
+<!-- =====================================================
+     PAGE 4
+     SECRET LETTER
+===================================================== -->
+
+<section class="page" id="page4">
+
+    <div class="letter-page">
+
+        <!-- LETTER HEADING -->
+
+        <div class="letter-heading">
+
+            <span>
+                🔒 CLASSIFIED
+            </span>
+
+            <h1>
+                A MESSAGE
+                <span>FROM BHONDU</span>
+            </h1>
+
+        </div>
+
+
+        <!-- =================================================
+             ENVELOPE
+        ================================================== -->
+
+        <div
+            class="envelope-container"
+            id="envelope"
+            onclick="openLetter()">
+
+            <div class="envelope">
+
+                <div class="envelope-back">
+                </div>
+
+                <div class="letter-paper">
+
+                    <div class="paper-content">
+                        💌
+                    </div>
+
+                </div>
+
+                <div class="envelope-flap">
+                </div>
+
+            </div>
+
+            <p>
+                CLICK TO OPEN 💌
+            </p>
+
+        </div>
+
+
+        <!-- =================================================
+             REAL LETTER
+        ================================================== -->
+
+        <div
+            class="real-letter"
+            id="realLetter">
+
+            <!-- SCROLL AREA -->
+
+            <div class="letter-scroll-area">
+
+                <div class="letter-paper-inside">
+
+
+                    <!-- STAMP -->
+
+                    <div class="stamp">
+                        ❤️
+                    </div>
+
+
+                    <!-- LETTER TITLE -->
+
+                    <h2>
+                        Dear Bhondu Behen, ❤️
+                    </h2>
+
+
+                    <!-- LETTER CONTENT -->
+
+                    <p>
+
+                        Okay, I probably don't say
+                        this enough...
+
+                        <br><br>
+
+                        Tu honestly the best sister
+                        ahe ji mala midali aahe in life. ❤️
+
+                        <br><br>
+
+                        Whenever I feel low, confused,
+                        or kahi samjat nahi na...
+
+                        <br>
+
+                        <strong>
+                            Tu nehmi tithe aste.
+                        </strong>
+
+                        <br>
+
+                        Mala samjun ghenyasathi,
+                        advice denyasathi,
+                        majhi care karnyasathi...
+                        and honestly, that means a lot to me.
+
+                        <br><br>
+
+                        But the most important thing?
+
+                        <br><br>
+
+                        <strong>
+                            Tu majhyavar jo trust thevtes na,
+                            that's something which actually means
+                            the most to me. ❤️
+                        </strong>
+
+                        <br><br>
+
+                        And remember one thing...
+
+                        <br>
+
+                        Tula kadhi hi majhi garaj padli,
+                        tar mi anytime i will be there for you.
+
+                        <br><br>
+
+                        Tujhya worst times madhe suddha
+                        mi always tujhya paathishi ubha rahnar.
+                        Kahi hi problem aso,
+                        situation kiti hi difficult aso...
+
+                        <br>
+
+                        <strong>
+                            Tu ekti nahi ahes.
+                            Bhondu Bhai always has your back. 🤝
+                        </strong>
+
+                        <br><br>
+
+                        And now comes our best part...
+
+                        <br>
+
+                        <strong>
+                            FOOD CRAVINGS + GEDIIII 😂❤️
+                        </strong>
+
+                        <br><br>
+
+                        Tujhya saglya food cravings handle karaycha
+                        mi full try karnar.Hopefully tula kadhi hi food cravings miss honar nahi he me nehmi try karen 😂
+
+                        <br>
+
+                        Ani gharatle problems? je chalu aahe 
+                        Te pan mi baghun gheto.
+                        Tu fakt tension nako gheu.
+
+                        <br><br>
+
+                        And obviously...
+
+                        <br>
+
+                        <strong>
+                            Good food + bike rides + mast gappaa
+                            = our future plans. 😎🏍️🍕
+                        </strong>
+
+                        <br><br>
+
+                        Tula fakt ekach goshta karaychi ahe...
+
+                        <br>
+
+                        <strong>
+                            Keep smiling. ❤️
+                        </strong>
+
+                        <br>
+
+                        That's literally what I manifest for you
+                        throughout my life.
+
+                        <br><br>
+
+                        Ani ho...
+
+                        <br>
+
+                        Kiti hi pissed off zalis majhyavar,
+                        kiti hi ragvlis jari tu mazya var,
+                        kadhi majhyashi bolaychach nahi asa
+                        ठरवलंस तरी...
+
+                        <br><br>
+
+                        <strong>
+                            Mi tula sodnar nahi. 😂
+                        </strong>
+
+                        <br><br>
+
+                        Mi call karel,
+                        message karel,
+                        tujhya paryant pochaycha
+                        jo possible way asel to use karel.
+
+                        <br>
+
+                        Tu bolat nahiye mhanun
+                        mi suddha gappa basnar nahi.
+
+                        <br>
+
+                        Kiti hi time lagla tari,
+                        mi full efforts dein
+                        and somehow tula parat majhyashi
+                        bolayla lavin.
+
+                        <br><br>
+
+                        Because...
+
+                        <br>
+
+                        <strong>
+                            You're not just my sister.
+                            You're my BHONDU. ❤️
+                        </strong>
+
+                        <br><br>
+
+                        And I genuinely pray ki
+                        tujhya life madhun sagle bad things,
+                        problems ani unnecessary tensions
+                        always dur rahot.
+
+                        <br><br>
+
+                        DEV always keep that
+                        <strong>
+                            big, healthy smile
+                        </strong>
+                        on your face.
+
+                        <br>
+
+                        Ani tujhya health kade pan
+                        DEVA ne nehmi laksh dyava.
+
+                        <br>
+
+                        Tujha migraine, sinus
+                        ani je kahi health problems ahet,
+                        te possible asel tar completely cure karot,
+                        or at least tyacha effect
+                        minimum possible thevot.
+
+                        <br><br>
+
+                        I just want you to be happy,
+                        healthy and peaceful.
+
+                        <br><br>
+
+                        <strong>
+                            MY BHONDU BEHEN, ❤️
+                            <br>
+                            I LOVE YOU.
+                            <br>
+                            I CARE FOR YOU.
+                            <br>
+                            FOR LIFE. ❤️
+                        </strong>
+
+                        <br><br>
+
+                        Stay blessed always. 🫶
+
+                        <br><br>
+
+                        Happy Raksha Bandhan, Bhondu! ❤️
+
+                        <br><br>
+
+                        — YOUR BHONDU BHAI 😎❤️
+
+                    </p>
+
+
+                    <!-- AWARD BUTTON -->
+
+                    <button
+                        class="comic-btn"
+                        onclick="goTo(5)">
+
+                        🏆 CLAIM YOUR AWARD
+
+                    </button>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- PAGE NUMBER -->
+
+    <div class="page-number">
+
+        04 / 05
+
+    </div>
+
+
+</section>
+```
+
+
+
+
+<!-- =====================================================
+     PAGE 5
+     CERTIFICATE
+===================================================== -->
+
+<section class="page" id="page5">
+
+
+    <div class="certificate-page">
+
+
+        <div class="certificate">
+
+
+            <div class="corner top-left">
+
+                ✦
+
+            </div>
+
+
+            <div class="corner top-right">
+
+                ✦
+
+            </div>
+
+
+            <div class="corner bottom-left">
+
+                ✦
+
+            </div>
+
+
+            <div class="corner bottom-right">
+
+                ✦
+
+            </div>
+
+
+
+            <div class="certificate-header">
+
+
+                <div class="mini-crown">
+
+                    👑
+
+                </div>
+
+
+                <p>
+
+                    THE OFFICIAL
+
+                </p>
+
+
+                <h1>
+
+                    SISTERHOOD
+
+                </h1>
+
+
+                <h2>
+
+                    CERTIFICATE OF EXCELLENCE
+
+                </h2>
+
+
+            </div>
+
+
+
+            <div class="certificate-line">
+
+            </div>
+
+
+
+            <p class="certify">
+
+                This certificate is proudly
+                awarded to
+
+            </p>
+
+
+
+            <div
+                class="certificate-name"
+                id="certificateName">
+
+                My Sister
+
+            </div>
+
+
+
+            <p class="reason">
+
+                for demonstrating exceptional
+                excellence in the fields of:
+
+            </p>
+
+
+
+            <div class="achievement-list">
+
+
+                <span>
+
+                    ❤️ Caring
+
+                </span>
+
+
+                <span>
+
+                    😂 Annoying Brother
+
+                </span>
+
+
+                <span>
+
+                    🍩 Cravings Theft
+
+                </span>
+
+
+                <span>
+
+                    🤝 Being There
+
+                </span>
+
+
+                <span>
+
+                    🪢 Sisterhood
+
+                </span>
+
+
+            </div>
+
+
+
+            <div class="award-text">
+
+
+                <strong>
+
+                    OFFICIALLY CERTIFIED
+
+                </strong>
+
+
+                <br>
+
+
+                <span>
+
+                    THE BEST SISTER EVER
+
+                </span>
+
+
+            </div>
+
+
+
+            <div class="certificate-bottom">
+
+
+                <div class="signature">
+
+
+                    <div class="signature-line">
+
+                    </div>
+
+
+                    <strong>
+
+                        BHONDU BHAI
+
+                    </strong>
+
+
+                    <small>
+
+                        Officially Annoyed
+
+                    </small>
+
+
+                </div>
+
+
+
+                <!-- STAMP -->
+
+                <div class="official-stamp">
+
+
+                    <div class="stamp-inner">
+
+                        ★ BEST ★
+
+                        <br>
+
+                        SISTER
+
+                        <br>
+
+                        ★ FOREVER ★
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="signature">
+
+
+                    <div class="signature-line">
+
+                    </div>
+
+
+                    <strong>
+
+                        RAKHI BOND 
+
+                    </strong>
+
+
+                    <small>
+
+                        Official Seal
+
+                    </small>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <div class="certificate-number">
+
+                CERTIFICATE NO.
+                RQ-2026-001 ❤️
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="certificate-actions">
+
+
+            <button
+                class="comic-btn"
+                onclick="printCertificate()">
+
+                🖨️ PRINT CERTIFICATE
+
+            </button>
+
+
+
+            <button
+                class="comic-btn purple"
+                onclick="goTo(1)">
+
+                🔄 START AGAIN
+
+            </button>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <div class="page-number">
+
+        05 / 05
+
+    </div>
+
+
+</section>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
